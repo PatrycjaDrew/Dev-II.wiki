@@ -1,12 +1,12 @@
 # Présentation du projet et du client
 
 ## Présentation du client 
-Monsieur Wieslaw Drewnowski et Madame Jolanta Drewnowska sont les propriétaires du magasin ALL STYLES, spécialisé dans la vente et la location d'outils et de machines destinés au secteur du bâtiment.
+Monsieur Wieslaw Drewnowski et madame Jolanta Drewnowska sont les propriétaires du magasin ALL STYLES, spécialisé dans la vente et la location d'outils et de machines destinés au secteur du bâtiment.
 
 
 ## Présentation du projet
 
-Monsieur et Madame Drewnowski souhaiteraient créer un site internet pour leur magasin car pour l'instant, ils n'en ont pas. Ils souhaiteraient pouvoir regrouper sur ce site toutes les machines qu'ils possèdent à la location, ainsi que les autres produits disponibles à la vente en magasin. En plus de ça, ils aimeraient que les clients puissent voir quelles machines sont encore disponibles à la location ou non, directement sur le site internet.
+Monsieur et madame Drewnowski souhaiteraient créer un site internet pour leur magasin car pour l'instant, ils n'en ont pas. Ils souhaiteraient pouvoir regrouper sur ce site toutes les machines qu'ils possèdent à la location, ainsi que les autres produits disponibles à la vente en magasin. En plus de ça, ils aimeraient que les clients puissent voir quelles machines sont encore disponibles à la location ou non, directement sur le site internet.
 
 Ils espèrent également que le site permettra à de nouvelles personnes de découvrir leur magasin, ce qui leur permettrait de gagner de nouveaux clients.
 
