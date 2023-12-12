@@ -59,6 +59,6 @@ Le budget prévu pour ce projet est de 3000€.
 
 Afin de pouvoir suivre l'avancement du projet, les clients souhaitent voir sa progression chaque semaine. Il a donc été décidé qu'une réunion aurait lieu tous les vendredis à 17h avec monsieur et madame Drewnowski.
 
-## MVP
+## Première version du projet
 
 La première itération du projet consistera en une simple page HTML avec le nom du magasin, les coordonnées du magasin ainsi que les différents onglets qu'aura le site (les produits, les machines, contact, ...).
