@@ -13,6 +13,7 @@
 ## Le client
 
 ## Le prestataire 
+Patrycja Drewnowska, élève en technologies de l'informatique à l'EPHEC.
 
 
 
