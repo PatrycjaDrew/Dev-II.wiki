@@ -48,7 +48,7 @@ Les clients actuels de M. Drewnowski ainsi que les personnes interessé par les 
 
 ## Les contraintes
 
-Le projet sera réalisé en JavaScript, HTML et CSS car ce sont les langages les plus approprié pour créer un beau sit internet. 
+Le projet sera réalisé en JavaScript, HTML et CSS car ce sont les langages les plus appropriés pour créer un beau site internet.
 
 
 # Organisation du projet
