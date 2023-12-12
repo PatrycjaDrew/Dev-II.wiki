@@ -37,14 +37,14 @@ Les clients actuels de M. Drewnowski ainsi que les personnes interessé par les 
 
 ## Les fonctionnalités
 
-• Le sit doit pouvoir être affiché dans plusieurs langues, en français et polonais
-• Affichage d'un message sur le sit lorsque le magasin est temporairement fermé 
-• Affichage en temps réel si les machines sont disponible ou non à la location 
-• Affichage de tous les produits porposé à la vente ainsi que les machines proposé à la location
-• Création d'un onglet avec toutes les informations nécessaires pour des nouveaux clients (addresse, numéro de téléphone, horaire d'ouverture et de fermeture)
-• Classer les produits en fonction de la catégories à la quelle ils appartiennent (exemple de catégories: peintures, pinceaux, parquet,...)
-• Possibilité de trier les produits en fonction de la marque, du prix, de la taille,...
-• Possibilité de réserver directement en ligne une machine pour la location
+* Le sit doit pouvoir être affiché dans plusieurs langues, en français et polonais
+* Affichage d'un message sur le sit lorsque le magasin est temporairement fermé 
+* Affichage en temps réel si les machines sont disponible ou non à la location 
+* Affichage de tous les produits porposé à la vente ainsi que les machines proposé à la location
+* Création d'un onglet avec toutes les informations nécessaires pour des nouveaux clients (addresse, numéro de téléphone, horaire d'ouverture et de fermeture)
+* Classer les produits en fonction de la catégories à la quelle ils appartiennent (exemple de catégories: peintures, pinceaux, parquet,...)
+* Possibilité de trier les produits en fonction de la marque, du prix, de la taille,...
+* Possibilité de réserver directement en ligne une machine pour la location
 
 ## Les contraintes
 
