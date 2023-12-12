@@ -1,21 +1,40 @@
+# Présentation du projet et du client
+
 ## Présentation du client 
 
 ## Présentation du projet
 
-## Objectif du client
 
-## Intervenants
 
-## Cible / Utilisateurs
 
-## Demandes fonctionnelles
 
-## Contraintes
+# Les intervenants
 
-## Charte graphique / ergonomie
+## Le client
 
-## Enveloppe budgétaire
+## Le prestataire 
+
+
+
+
+# Objectif du projet
+
+## Les objectifs
+## Les profils ciblés par le projet
+
+
+
+# Les fonctionnalités et contraintes
+
+## Les fonctionnalités
+
+## Les contraintes
+
+
+# Organisation du projet
+
+## Le budget
 
 ## Planification
 
-## Prototype / MVP
+## MVP
