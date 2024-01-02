@@ -1,1 +1,13 @@
-Synthèse sur la gestion de projet informatique
+## Les 3 differents types de gestion de projet sont:
+
+1. Modèle en cascade
+2. Modèle en V
+3. Cycle en spirale
+
+
+
+
+
+
+## Bibliographie:
+Slides du cours : "Notions de projet informatique", V. Van den Schrieck
