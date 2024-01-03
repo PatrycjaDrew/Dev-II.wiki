@@ -32,14 +32,17 @@ Les étapes principales du modèle en cascade sont:
 ## 2. Modèle en V
 ![image](https://github.com/PatrycjaDrew/Dev-II/assets/148984332/08a14865-863c-41d3-9980-8da604e62680)
 
+
+
+
 **Les avantages:**
-Test entre chaque étapes, pas uniquement à la fin du projet 
-Convient au projet où on connait dès le départ toutes les exigences 
+* Test entre chaque étapes, pas uniquement à la fin du projet 
+* Convient au projet où on connait dès le départ toutes les exigences 
 
 
 **Les inconvénients:**
-Pas addapté aux projets plus complexes où les exigences peuvent évoluer
-Le client voit les résultats uniquement à la fin du projet
+* Pas addapté aux projets plus complexes où les exigences peuvent évoluer
+* Le client voit les résultats uniquement à la fin du projet
 
 
 
