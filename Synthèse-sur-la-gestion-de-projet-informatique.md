@@ -73,6 +73,16 @@ Les différentes étapes du modèle en spirale:
 
 # Les étapes du cycle de développement:
 
+1. **Analyse des besoins:** Prise de rendez-vous avec le client afin d'avoir une présentation du projet et de pouvoir déterminer clairement les différentes fonctionnalités, les objectifs du projet et les contraintes du projet.
+2. **Planification:** Détermination du budget ainsi que du temps nécessaire à la réalisation du projet. Création d'un planning détaillé pour pouvoir arriver à un projet abouti et réalisé dans les délais.
+3. **Conception:** Conception de l'architecture du logiciel, création du MVP (une première version du projet).
+4. **Développement:** Écriture du code, création du programme informatique. Dans cette étape, on programme et on implémente toutes les fonctionnalités définies plus tôt dans le cahier des charges.
+5. **Tests:** Création de tests afin de vérifier que le programme fonctionne correctement et que tout fonctionne comme il faut.
+6. **Déploiement:** Le logiciel est configuré sur les ordinateurs des utilisateurs finaux. Le logiciel est prêt à être utilisé.
+7. **Maintenance:** S'assurer qu'après le déploiement du logiciel, ce dernier fonctionne correctement. Création de mises à jour, correction d'éventuelles erreurs qui seraient apparues. Ajout de nouvelles fonctionnalités, amélioration du produit.
+ 
+
+
 # Bibliographie:
 * Slides du cours : "Notions de projet informatique", V. Van den Schrieck
 * "Conception et Developpement d'un logiciel de gestion commerciale", Mchangama Ismaila, https://www.memoireonline.com/02/09/2005/m_Conception-et-Developpement-dun-logiciel--de-gestion-commerciale15.html
@@ -80,3 +90,5 @@ Les différentes étapes du modèle en spirale:
 * "Cycle en V en gestion de projet : définition, méthode et intérêt", Ines Sancelot, https://blog.hubspot.fr/marketing/cycle-en-v
 * "Modèle en spirale : le modèle de gestion des risques pour le développement logiciel", https://www.ionos.fr/startupguide/productivite/modele-en-spirale/
 * "Modèle en spirale : quand l’utiliser ? Avantages et inconvénients", Matthieu Martin, https://www.guru99.com/fr/what-is-spiral-model-when-to-use-advantages-disadvantages.html
+* "Les 7 phases du cycle de vie du développement logiciel", https://mobiskill.fr/blog/conseils-emploi-tech/les-7-phases-du-cycle-de-vie-du-developpement-logiciel/
+* "Cycle de vie du développement logiciel : Qu’est-ce que le SDLC ?", https://www.eurotechconseil.com/blog/cycle-de-vie-developpement-logiciel/
