@@ -54,6 +54,23 @@ Les différentes étapes du modèle en V:
 ## 3. Cycle en spirale
 ![image](https://github.com/PatrycjaDrew/Dev-II/assets/148984332/b5a729f1-34cd-4cb6-bffb-34dfa7dab70b)
 
+Celon ce modèle, les étapes du projet ne doivent pas être réalisée de manière linéaire mais itérative. Les étapes du projet ne sont pas réalisé une seule fois mais on reviens constament sur les mêmes étapes, en spirale. Ce type de gestion de projet est plus addapté aux projets complexes, il permet aussi de mieux faire face aux imprévu qui pourraient apparaitre lors de la réalisation du projet.
+
+
+# Les étapes du cycle de développement:
+* La préparation
+* L'analyse de risques
+* Le codage et les tests
+* Évaluation
+
+
+**Les avantages:**
+* Addapté au projets plus complexe
+* S'addapte facilement aux imprévus
+
+**Les inconvénients:**
+* Le projet met plus de temps à être réalisé
+* Risque de ne pas respecter le budget
 
 
 
@@ -63,3 +80,5 @@ Les différentes étapes du modèle en V:
 * "Conception et Developpement d'un logiciel de gestion commerciale", Mchangama Ismaila, https://www.memoireonline.com/02/09/2005/m_Conception-et-Developpement-dun-logiciel--de-gestion-commerciale15.html
 * "Quelles sont les principales méthodes de gestion de projets ?", Laurent GRANGER, https://www.manager-go.com/gestion-de-projet/methodes.htm
 * "Cycle en V en gestion de projet : définition, méthode et intérêt", Ines Sancelot, https://blog.hubspot.fr/marketing/cycle-en-v
+* "Modèle en spirale : le modèle de gestion des risques pour le développement logiciel", https://www.ionos.fr/startupguide/productivite/modele-en-spirale/
+* "Modèle en spirale : quand l’utiliser ? Avantages et inconvénients", Matthieu Martin, https://www.guru99.com/fr/what-is-spiral-model-when-to-use-advantages-disadvantages.html
