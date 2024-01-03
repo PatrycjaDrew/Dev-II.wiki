@@ -1,3 +1,6 @@
+_Patrycja Drewnowska _
+_3 janvier 2024_
+
 # Les 3 differents types de gestion de projet sont:
 
 1. Modèle en cascade
