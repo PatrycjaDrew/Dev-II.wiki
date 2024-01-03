@@ -24,7 +24,7 @@ Les étapes principales du modèle en cascade sont:
 
 
 **Les inconvénients:**
-* Pas flexible, difficile de géré les imprévus
+* Pas flexible, difficile de gérer les imprévus
 * Il y a un risque d'avoir mal prévu les étapes
 * Les tests sont réalisé à la fin, ce qui est vraiment tard 
 
@@ -32,7 +32,12 @@ Les étapes principales du modèle en cascade sont:
 ## 2. Modèle en V
 ![image](https://github.com/PatrycjaDrew/Dev-II/assets/148984332/08a14865-863c-41d3-9980-8da604e62680)
 
+Ce modèle de gestion de projet est issu du modèle en cascade, on suit les étapes de manière linéaire danc ce modèle aussi. Ce modèle est appelé, modèle en V, car le shéma prend la forme d'un V. La partie descendante du shéma représente la conception et la réalisation du projet tandi que la partie montante représente la phase de test. Chaque étape de la conception du projet a donc une phase de test qui y est associé.
 
+Les différentes étapes du modèle en V:
+* La partie de gauche correspond à la conception, à la définition et planification du projet 
+* La partie centrale correspond à la réalisation du projet
+* La partie de droite correspond au tests
 
 
 **Les avantages:**
@@ -57,3 +62,4 @@ Les étapes principales du modèle en cascade sont:
 * Slides du cours : "Notions de projet informatique", V. Van den Schrieck
 * "Conception et Developpement d'un logiciel de gestion commerciale", Mchangama Ismaila, https://www.memoireonline.com/02/09/2005/m_Conception-et-Developpement-dun-logiciel--de-gestion-commerciale15.html
 * "Quelles sont les principales méthodes de gestion de projets ?", Laurent GRANGER, https://www.manager-go.com/gestion-de-projet/methodes.htm
+* "Cycle en V en gestion de projet : définition, méthode et intérêt", Ines Sancelot, https://blog.hubspot.fr/marketing/cycle-en-v
