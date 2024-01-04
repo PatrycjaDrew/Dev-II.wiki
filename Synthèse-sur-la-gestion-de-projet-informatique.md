@@ -78,7 +78,7 @@ Les différentes étapes du modèle en spirale:
 
 Les étapes peuvent légèrement changer en fonction du projet, mais voici les principales phases qu'on retrouve dans les projets informatiques :
 
-1. **Analyse des besoins:** Prise de rendez-vous avec le client afin d'avoir une présentation du projet et de pouvoir déterminer clairement les différentes fonctionnalités, les objectifs du projet et les contraintes du projet.
+1. **Analyse des besoins:** Prise de rendez-vous avec le client afin d'avoir une présentation du projet et de pouvoir déterminer clairement les différentes fonctionnalités, les objectifs du projet et les contraintes du projet. Création du cahier des charges en se basant sur ce que le client veux.
 2. **Planification:** Détermination du budget ainsi que du temps nécessaire à la réalisation du projet. Création d'un planning détaillé pour pouvoir arriver à un projet abouti et réalisé dans les délais.
 3. **Conception:** Conception de l'architecture du logiciel, création du MVP (une première version du projet).
 4. **Développement:** Écriture du code, création du programme informatique. Dans cette étape, on programme et on implémente toutes les fonctionnalités définies plus tôt dans le cahier des charges.
