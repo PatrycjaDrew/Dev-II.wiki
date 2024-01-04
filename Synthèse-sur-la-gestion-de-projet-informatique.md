@@ -80,7 +80,7 @@ Les étapes peuvent légèrement changer en fonction du projet, mais voici les p
 
 1. **Analyse des besoins:** Prise de rendez-vous avec le client afin d'avoir une présentation du projet et de pouvoir déterminer clairement les différentes fonctionnalités, les objectifs du projet et les contraintes du projet. Création du cahier des charges en se basant sur ce que le client veux.
 2. **Planification:** Détermination du budget ainsi que du temps nécessaire à la réalisation du projet. Création d'un planning détaillé pour pouvoir arriver à un projet abouti et réalisé dans les délais.
-3. **Conception:** Conception de l'architecture du logiciel, création du MVP (une première version du projet).
+3. **Conception:** Conception de l'architecture du logiciel, création du MVP (une première version du projet), et création de l'UML.
 4. **Développement:** Écriture du code, création du programme informatique. Dans cette étape, on programme et on implémente toutes les fonctionnalités définies plus tôt dans le cahier des charges.
 5. **Tests:** Création de tests afin de vérifier que le programme fonctionne correctement et que tout fonctionne comme il faut.
 6. **Déploiement:** Le logiciel est configuré sur les ordinateurs des utilisateurs finaux. Le logiciel est prêt à être utilisé.
