@@ -7,3 +7,6 @@ Depuis la dernière évaluation voici ce que j'ai modifié:
 * J'ai modifié les post conditions de tous les opérateur pour dire qu'un nouvel objet Fraction était créer lorsque l’opération  est effectuée
 * J'ai modifié ce que j'ai écrit dans le '__name__ == "__main__"' pour vérifier que tous fonctionnait bien
 
+
+la vidéo:
+https://github.com/PatrycjaDrew/Dev-II/blob/main/ClasseFraction.mov
