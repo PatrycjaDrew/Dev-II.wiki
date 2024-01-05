@@ -8,3 +8,4 @@ https://github.com/PatrycjaDrew/Dev-II/blob/main/fraction_correction.py
 
 liens vers le tableau excel:
 
+https://github.com/PatrycjaDrew/Dev-II/blob/main/test_classeFraction.xlsx
