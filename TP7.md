@@ -9,4 +9,4 @@ Depuis la dernière évaluation voici ce que j'ai modifié:
 
 
 la vidéo:
-https://github.com/PatrycjaDrew/Dev-II/blob/main/ClasseFraction.mov
+https://github.com/PatrycjaDrew/Dev-II/blob/main/video/classeFractionVideo.mp4
